@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kỳ Đạo — Học Viện &amp; Trò Chơi Cờ Tướng</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-seal" aria-hidden="true">帥</div>
+        <div>
+          <div class="brand-title">Kỳ Đạo — Học Viện Cờ Tướng</div>
+          <div class="brand-sub">Học luật từng bước · Khai cuộc · Cờ thế · Đấu AI kèm Huấn luyện viên</div>
+        </div>
+      </div>
+
+      <nav class="nav-tabs" role="tablist" aria-label="Chế độ học và chơi">
+        <button class="nav-tab active" data-tab="academy" role="tab">📚 Học Từng Bước</button>
+        <button class="nav-tab" data-tab="openings" role="tab">📖 Khai Cuộc</button>
+        <button class="nav-tab" data-tab="puzzles" role="tab">🧩 Cờ Thế</button>
+        <button class="nav-tab" data-tab="play" role="tab">⚔️ Đấu AI &amp; Huấn Luyện</button>
+        <button class="nav-tab" data-tab="lan" role="tab">🌐 Chơi 2 Máy (LAN)</button>
+        <button class="nav-tab" data-tab="sandbox" role="tab">🔍 Tra Cứu &amp; Thử Luật</button>
+      </nav>
+
+      <div class="header-controls">
+        <select id="labelModeSelect" class="pill-select" title="Kiểu hiển thị chữ trên quân cờ">
+          <option value="both">Chữ: Hán + Việt</option>
+          <option value="hanzi">Chữ: Thuần Hán</option>
+          <option value="viet">Chữ: Thuần Việt</option>
+        </select>
+        <button id="flipBoardBtn" class="icon-btn" title="Xoay ngược bàn cờ">🔄 Lật bàn</button>
+        <button id="soundToggleBtn" class="icon-btn" title="Bật/tắt âm thanh">🔊 Âm</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="main-shell">
+    <section class="board-column" aria-label="Khu vực bàn cờ">
+      <div class="board-frame">
+        <div id="boardMount" class="board-mount"></div>
+      </div>
+      <div class="board-status-bar">
+        <span id="turnBadge" class="turn-badge red">🔴 Lượt Đỏ đi</span>
+        <span id="boardStatusText">Chọn một quân cờ để bắt đầu</span>
+      </div>
+    </section>
+
+    <section id="panelColumn" class="panel-column" aria-live="polite"></section>
+  </main>
+
+  <script src="js/constants.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/ai.js"></script>
+  <script src="js/sound.js"></script>
+  <script src="js/lessons.js"></script>
+  <script src="js/openings.js"></script>
+  <script src="js/puzzles.js"></script>
+  <script src="js/board.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

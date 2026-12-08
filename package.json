@@ -1,0 +1,10 @@
+{
+  "name": "ky-dao-co-tuong",
+  "version": "1.0.0",
+  "description": "Kỳ Đạo — Học Viện & Trò Chơi Cờ Tướng (hỗ trợ chơi 2 máy qua mạng LAN)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/verify_engine.js && node tests/verify_server.js"
+  }
+}
